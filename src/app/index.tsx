@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { View, Text, StyleSheet, Pressable } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import TeamRow from '../components/TeamRow';
 
 export default function HomeScreen() {
   const [goals, setGoals] = useState(0);
@@ -15,6 +16,9 @@ export default function HomeScreen() {
       <Pressable style={styles.resetbutton} onPress={() => setGoals(goals *0)}>
         <Text style={styles.buttonText}>Reset</Text>
       </Pressable>
+      <TeamRow name="Barcelona" />
+<TeamRow name="Madrid" />
+<TeamRow name="Alaves" />
     </View>
   );
 }
